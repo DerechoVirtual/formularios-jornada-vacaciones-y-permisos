@@ -11,16 +11,6 @@ description: "Índice de los 87 formularios de Jornada, vacaciones, permisos y c
 
 Para el tiempo de trabajo: jornada y horario, registro de jornada, horas extraordinarias y trabajo nocturno, vacaciones, permisos retribuidos y no retribuidos, reducción de jornada y adaptación por conciliación, excedencias y reingreso, suspensiones del contrato y trabajo a distancia.
 
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Petición de reducción de jornada por cuidado de un hijo»
-- «Solicitud de excedencia voluntaria»
-- «Acuerdo de trabajo a distancia»
-
 ## Instrucciones para Claude
 
 ### Paso 0: Jurisprudenciator en esta skill (obligatorio)
@@ -46,11 +36,11 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-jornada-vacaciones-y-permisos:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-jornada-vacaciones-y-permisos:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
 
 ### Demandas, peticiones y solicitudes iniciales (6)
 
@@ -62,7 +52,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0275 | Demanda de la trabajadora víctima de violencia de género para reducir su jornada | `demanda-trabajadora-victima-violencia-genero-reducir-lab-0275` |
 | LAB-0276 | Demanda de la trabajadora víctima de violencia de género para reordenar su tiempo de trabajo | `demanda-trabajadora-victima-violencia-genero-reordenar-lab-0276` |
 | LAB-0287 | Demanda de reincorporación tras la excedencia voluntaria y de indemnización por el retraso | `demanda-reincorporacion-tras-excedencia-voluntaria-lab-0287` |
-
 ### Contratos, pactos y cláusulas (10)
 
 | Código | Formulario | Skill |
@@ -77,7 +66,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0311 | Pacto con el trabajador para la realización de horas extraordinarias | `pacto-trabajador-realizacion-horas-extraordinarias-lab-0311` |
 | LAB-0313 | Acuerdo que fija las fechas de disfrute de las vacaciones | `acuerdo-fija-fechas-disfrute-vacaciones-lab-0313` |
 | LAB-0314 | Pacto sobre el pago o la compensación con descanso de las horas extraordinarias | `pacto-sobre-pago-compensacion-descanso-horas-lab-0314` |
-
 ### Comunicaciones, requerimientos y cartas (14)
 
 | Código | Formulario | Skill |
@@ -96,7 +84,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0304 | Carta de la empresa que rechaza suspender el contrato a petición del trabajador | `carta-empresa-rechaza-suspender-contrato-peticion-lab-0304` |
 | LAB-0317 | Notificación al trabajador de la suspensión del contrato por una causa prevista en él | `notificacion-trabajador-suspension-contrato-causa-lab-0317` |
 | LAB-0318 | Aviso del trabajador a la empresa de la suspensión de su contrato por privación de libertad | `aviso-trabajador-empresa-suspension-contrato-privacion-lab-0318` |
-
 ### Escritos de trámite y otros (57)
 
 | Código | Formulario | Skill |

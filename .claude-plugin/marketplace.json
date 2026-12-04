@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Jornada, vacaciones, permisos y conciliación · España (87 formularios). Para el tiempo de trabajo: jornada y horario, registro de jornada, horas extraordinarias y trabajo nocturno, vacaciones, permisos retribuidos y no retribuidos, reducción de jornada y adaptación por conciliación, excedencias y reingreso, suspensiones del contrato y trabajo a distancia. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-    "version": "1.1.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "formularios-jornada-vacaciones-y-permisos",
       "source": "./",
       "description": "Jornada, vacaciones, permisos y conciliación · España (87 formularios). Para el tiempo de trabajo: jornada y horario, registro de jornada, horas extraordinarias y trabajo nocturno, vacaciones, permisos retribuidos y no retribuidos, reducción de jornada y adaptación por conciliación, excedencias y reingreso, suspensiones del contrato y trabajo a distancia. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
